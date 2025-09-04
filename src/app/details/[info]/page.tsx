@@ -51,7 +51,7 @@ export default function Info() {
   const decoded = decodeURIComponent(lastSegment);
     
   
-  console.log("Decoded Param:", decoded);
+//   console.log("Decoded Param:", decoded);
 
   const data = cardsData.filter((item) => item.title === decoded);
 

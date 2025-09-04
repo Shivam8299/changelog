@@ -38,7 +38,9 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar/>
+        <div className="fixed top-1 z-80 bg-[#F0F8FFE6]">
+          <Navbar/>
+        </div>
         {children}
       </body>
     </html>

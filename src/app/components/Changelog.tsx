@@ -65,7 +65,7 @@ function Changelog() {
       style={{
         borderRadius: "inherit",
         background: `
-          #F0F8FFE6 url("https://framerusercontent.com/images/6mcf62RlDfRfU61Yg5vb2pefpi4.png")
+           url("https://framerusercontent.com/images/6mcf62RlDfRfU61Yg5vb2pefpi4.png")
           repeat left top / 18px
         `,
         border: 0,
